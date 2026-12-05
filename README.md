@@ -1,25 +1,25 @@
-# plant-stock-organizer
+
 🌿 Plant Stock Organizer
 
 A simple Python + MySQL project to manage the stock of a gardening business.
 You can add, view, update, search and delete plants from a easy menu in the terminal.
 
-✨ Features
+Features
 
-• ➕ Add a new plant (ID, name, type, stock, price, sold status)
-• 👀 View all plants
-• ✏️ Update stock, price and sold status
-• 🔍 Search plants by name
-• 🗑️ Delete a plant
-• 🛡️ Safe database queries (no SQL injection)
+Add a new plant (ID, name, type, stock, price, sold status)
+View all plants
+Update stock, price and sold status
+Search plants by name
+Delete a plant
+Safe database queries (no SQL injection)
 
-🛠️ Technologies Used
+Technologies Used
 
 • Python 3
 • MySQL
 • mysql-connector-python
 
-📦 How to Run
+How to Run
 
 1. Install Python and MySQL on your computer.
 2. Install the connector:
@@ -29,7 +29,7 @@ pip install mysql-connector-python
 python plant_stock_organizer.py
 5. Type your MySQL password when asked.
 
-🗂️ Database Table: plants
+Database Table: plants
 
 Column
 Type
@@ -50,5 +50,4 @@ price
 DECIMAL
 Price of one plant
 sold
-TINYINT
 1 = Sold, 0 = Not sold
