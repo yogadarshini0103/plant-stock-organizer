@@ -6,12 +6,12 @@ You can add, view, update, search and delete plants from a easy menu in the term
 
 Features
 
-Add a new plant (ID, name, type, stock, price, sold status)
-View all plants
-Update stock, price and sold status
-Search plants by name
-Delete a plant
-Safe database queries (no SQL injection)
+Add a new plant (ID, name, type, stock, price, sold status),
+View all plants,
+Update stock, price and sold status,
+Search plants by name,
+Delete a plant,
+Safe database queries.
 
 Technologies Used
 
